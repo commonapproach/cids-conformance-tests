@@ -1,0 +1,375 @@
+[
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Organization",
+    "@id": "https://sample-org-d.example/Organization/OrgD/",
+    "hasLegalName": "Sample Organization D",
+    "hasAddress": [
+      "https://sample-org-d.example/Address/OrgD/"
+    ],
+    "hasID": [
+      "https://sample-org-d.example/OrganizationID/OrgD/"
+    ],
+    "hasOutcome": [
+      "https://sample-org-d.example/Outcome/ImprovedAdultLiteracy/",
+      "https://sample-org-d.example/Outcome/BetterJobProspects/"
+    ],
+    "hasIndicator": [
+      "https://sample-org-d.example/Indicator/LearnersEnrolled/",
+      "https://sample-org-d.example/Indicator/CompletionRate/"
+    ],
+    "hasWebAddress": "https://sample-org-d.example/",
+    "hasPurpose": "Free literacy classes for adults in Winnipeg.",
+    "hasDescription": "A fictional learning collective used in the CIDS example capsules.",
+    "numberOfEmployees": 14,
+    "hasContact": [
+      "https://sample-org-d.example/Person/ProgramLead/"
+    ],
+    "hasCharacteristic": [
+      "https://sample-org-d.example/Characteristic/NewcomerLearners/"
+    ]
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Address",
+    "@id": "https://sample-org-d.example/Address/OrgD/",
+    "streetAddress": "7 Fictional Crescent",
+    "addressLocality": "Winnipeg",
+    "addressRegion": "MB",
+    "postalCode": "R3C 0D4",
+    "addressCountry": "Canada",
+    "extendedAddress": "Suite 210",
+    "postOfficeBoxNumber": "PO Box 4417"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "org:OrganizationID",
+    "@id": "https://sample-org-d.example/OrganizationID/OrgD/",
+    "hasIdentifier": "456789123RC0001",
+    "issuedBy": "https://codelist.commonapproach.org/CanadianCorporateRegistries#cra",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Theme",
+    "@id": "https://metadata.un.org/sdg/4",
+    "hasName": "Goal 4: Quality education",
+    "hasDescription": "Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Outcome",
+    "@id": "https://sample-org-d.example/Outcome/ImprovedAdultLiteracy/",
+    "hasName": "Improved adult literacy",
+    "hasDescription": "Adult learners gain the reading and writing skills they need for work and daily life.",
+    "forTheme": [
+      "https://metadata.un.org/sdg/4"
+    ],
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/",
+    "hasIndicator": [
+      "https://sample-org-d.example/Indicator/LearnersEnrolled/",
+      "https://sample-org-d.example/Indicator/CompletionRate/"
+    ],
+    "hasCode": [
+      "https://sample-standards-a.example/Code/OUT-ADULT"
+    ],
+    "canProduce": [
+      "https://sample-org-d.example/Outcome/BetterJobProspects/"
+    ]
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Indicator",
+    "@id": "https://sample-org-d.example/Indicator/LearnersEnrolled/",
+    "hasName": "Adult learners enrolled",
+    "hasDescription": "Adults enrolled in the literacy program during the year.",
+    "unitDescription": "Learners",
+    "unit_of_measure": "https://ontology.commonapproach.org/cids#countUnit",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/",
+    "forOutcome": "https://sample-org-d.example/Outcome/ImprovedAdultLiteracy/",
+    "forTheme": [
+      "https://metadata.un.org/sdg/4",
+      "https://sample-org-d.example/Theme/AdultLiteracy/"
+    ],
+    "hasIndicatorReport": [
+      "https://sample-org-d.example/IndicatorReport/LearnersEnrolled/2022",
+      "https://sample-org-d.example/IndicatorReport/LearnersEnrolled/2023",
+      "https://sample-org-d.example/IndicatorReport/LearnersEnrolled/2024"
+    ],
+    "hasIdentifier": "ORGD-IND-001",
+    "hasCode": [
+      "https://sample-standards-a.example/Code/LIT-01"
+    ],
+    "definedBy": "https://sample-standards-a.example/Organization/StandardsA/",
+    "cids:describesPopulation": {
+      "@id": "https://sample-org-d.example/Population/AdultLearners"
+    },
+    "hasBaseline": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "150",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#countUnit"
+    },
+    "hasThreshold": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "200",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#countUnit"
+    }
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:IndicatorReport",
+    "@id": "https://sample-org-d.example/IndicatorReport/LearnersEnrolled/2022",
+    "hasName": "Adult learners enrolled 2022",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "251",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#countUnit"
+    },
+    "startedAtTime": "2022-01-01T00:00:00-06:00",
+    "endedAtTime": "2022-12-31T23:59:59-06:00",
+    "forIndicator": "https://sample-org-d.example/Indicator/LearnersEnrolled/",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/",
+    "cids:hasComment": [
+      "Enrolment includes the spring intake only.",
+      "Figures checked against the attendance register."
+    ]
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:IndicatorReport",
+    "@id": "https://sample-org-d.example/IndicatorReport/LearnersEnrolled/2023",
+    "hasName": "Adult learners enrolled 2023",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "274",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#countUnit"
+    },
+    "startedAtTime": "2023-01-01T00:00:00-06:00",
+    "endedAtTime": "2023-12-31T23:59:59-06:00",
+    "forIndicator": "https://sample-org-d.example/Indicator/LearnersEnrolled/",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:IndicatorReport",
+    "@id": "https://sample-org-d.example/IndicatorReport/LearnersEnrolled/2024",
+    "hasName": "Adult learners enrolled 2024",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "290",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#countUnit"
+    },
+    "startedAtTime": "2024-01-01T00:00:00-06:00",
+    "endedAtTime": "2024-12-31T23:59:59-06:00",
+    "forIndicator": "https://sample-org-d.example/Indicator/LearnersEnrolled/",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Indicator",
+    "@id": "https://sample-org-d.example/Indicator/CompletionRate/",
+    "hasName": "Program completion rate",
+    "hasDescription": "Percent of enrolled learners who completed the program.",
+    "unitDescription": "Percent",
+    "unit_of_measure": "https://ontology.commonapproach.org/cids#percentUnit",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/",
+    "forOutcome": "https://sample-org-d.example/Outcome/ImprovedAdultLiteracy/",
+    "forTheme": [
+      "https://metadata.un.org/sdg/4"
+    ],
+    "hasIndicatorReport": [
+      "https://sample-org-d.example/IndicatorReport/CompletionRate/2022",
+      "https://sample-org-d.example/IndicatorReport/CompletionRate/2023",
+      "https://sample-org-d.example/IndicatorReport/CompletionRate/2024"
+    ]
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:IndicatorReport",
+    "@id": "https://sample-org-d.example/IndicatorReport/CompletionRate/2022",
+    "hasName": "Program completion rate 2022",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "66",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#percentUnit"
+    },
+    "startedAtTime": "2022-01-01T00:00:00-06:00",
+    "endedAtTime": "2022-12-31T23:59:59-06:00",
+    "forIndicator": "https://sample-org-d.example/Indicator/CompletionRate/",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:IndicatorReport",
+    "@id": "https://sample-org-d.example/IndicatorReport/CompletionRate/2023",
+    "hasName": "Program completion rate 2023",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "68",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#percentUnit"
+    },
+    "startedAtTime": "2023-01-01T00:00:00-06:00",
+    "endedAtTime": "2023-12-31T23:59:59-06:00",
+    "forIndicator": "https://sample-org-d.example/Indicator/CompletionRate/",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:IndicatorReport",
+    "@id": "https://sample-org-d.example/IndicatorReport/CompletionRate/2024",
+    "hasName": "Program completion rate 2024",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "71",
+      "unit_of_measure": "https://ontology.commonapproach.org/cids#percentUnit"
+    },
+    "startedAtTime": "2024-01-01T00:00:00-06:00",
+    "endedAtTime": "2024-12-31T23:59:59-06:00",
+    "forIndicator": "https://sample-org-d.example/Indicator/CompletionRate/",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": [
+      "cids:StandardsOrganization",
+      "cids:Organization"
+    ],
+    "@id": "https://sample-standards-a.example/Organization/StandardsA/",
+    "hasLegalName": "Sample Standards Body A"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Code",
+    "@id": "https://sample-standards-a.example/Code/LIT-01",
+    "hasName": "Adult learners enrolled (LIT-01)",
+    "hasDescription": "Standard indicator code for adult literacy enrolment.",
+    "definedBy": "https://sample-standards-a.example/Organization/StandardsA/",
+    "hasIdentifier": "LIT-01",
+    "hasSpecification": "https://sample-standards-a.example/spec/LIT-01",
+    "sch:codeValue": "LIT-01"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Code",
+    "@id": "https://sample-standards-a.example/Code/OUT-ADULT",
+    "hasName": "Adult literacy outcome (OUT-ADULT)",
+    "hasDescription": "Standard outcome code for adult literacy.",
+    "definedBy": "https://sample-standards-a.example/Organization/StandardsA/",
+    "sch:codeValue": "OUT-ADULT"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Theme",
+    "@id": "https://sample-org-d.example/Theme/AdultLiteracy/",
+    "hasName": "Adult literacy",
+    "hasDescription": "Reading, writing and numeracy for adults.",
+    "relatesTo": [
+      "https://sample-org-d.example/Theme/LifelongLearning/"
+    ],
+    "hasCode": [
+      "https://sample-standards-a.example/Code/OUT-ADULT"
+    ]
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Theme",
+    "@id": "https://sample-org-d.example/Theme/LifelongLearning/",
+    "hasName": "Lifelong learning",
+    "hasDescription": "Learning at every stage of life."
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Person",
+    "@id": "https://sample-org-d.example/Person/ProgramLead/",
+    "givenName": "Sample",
+    "familyName": "Contact D",
+    "hasEmail": "contact@sample-org-d.example"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Characteristic",
+    "@id": "https://sample-org-d.example/Characteristic/NewcomerLearners/",
+    "hasName": "Learners who are newcomers to Canada",
+    "hasDescription": "Learners who arrived in Canada in the last five years."
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "i72:Population",
+    "@id": "https://sample-org-d.example/Population/AdultLearners",
+    "label": "Adult learners"
+  },
+  {
+    "@context": [
+      "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+      "https://ontology.commonapproach.org/contexts/sffContext.jsonld"
+    ],
+    "@type": "cids:Outcome",
+    "@id": "https://sample-org-d.example/Outcome/BetterJobProspects/",
+    "hasName": "Better job prospects",
+    "hasDescription": "Learners qualify for jobs that need a literacy certificate.",
+    "forOrganization": "https://sample-org-d.example/Organization/OrgD/"
+  }
+]
